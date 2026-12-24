@@ -5,6 +5,7 @@ package org.example;
 public class Main {
     static void main() {
         System.out.println("we are learning jdbc");
-        DbConnection.getConnection();
+//        DbConnection.getConnection();
+        StudentDb.getData();
     }
 }
