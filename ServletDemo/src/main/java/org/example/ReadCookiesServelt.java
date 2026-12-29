@@ -18,7 +18,10 @@ public class ReadCookiesServelt extends HttpServlet {
         res.setContentType("text/html");
 
         if(cookies != null){
-            res.getWriter().println("<h1> " + cookies[0].getName() +"  " + cookies[0].getValue() +"</h1>");
+            for (int i = 0;i<cookies.length;i++){
+                res.getWriter().println("<h1> " + cookies[i].getName() +"  " + cookies[i].getValue() +"</h1>");
+
+            }
         }
     }
 }

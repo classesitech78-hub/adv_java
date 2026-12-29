@@ -17,7 +17,12 @@ public class CookieServelt extends HttpServlet {
         cookie.setMaxAge(60*60);
         cookie.setHttpOnly(true);
 
+        Cookie cookie1 = new Cookie("admin","Krishna");
+        cookie1.setMaxAge(60 * 60);
+        cookie1.setHttpOnly(true);
+
         res.addCookie(cookie);
+        res.addCookie(cookie1);
 
         res.getWriter().println(
                 "Cookie Created Successfully"
